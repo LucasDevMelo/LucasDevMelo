@@ -1,11 +1,11 @@
-<img src="./assets/hero.svg" width="100%" alt="Lucas Lopes: do protótipo em notebook à produção" />
+<img src="./assets/hero.svg" width="100%" alt="Lucas Lopes: from notebook prototype to production" />
 
-### `$ cat sobre.md`
+### `$ cat about.md`
 
-**Engenheiro de IA & Software.** Eu gosto de transformar ideias em produtos que funcionam de verdade, do protótipo em notebook até o sistema rodando em produção.
+**AI & Software Engineer.** I like turning ideas into products that actually work, from the notebook prototype to the system running in production.
 
-No dia a dia trabalho com modelos de Machine Learning, integrações com LLMs e o stack completo por trás: APIs, banco, infra, frontend. O que me move é escrever código bem feito que resolve problemas de gente real.
+Day to day, I work with Machine Learning models, LLM integrations, and the full stack behind them: APIs, databases, infrastructure, frontend. What drives me is writing well-crafted code that solves real people's problems.
 
-<a href="https://www.linkedin.com/in/lucaslopesw"><img src="./assets/linkedin.svg" height="44" alt="LinkedIn de Lucas Lopes" /></a>
+<a href="https://www.linkedin.com/in/lucaslopesw"><img src="./assets/linkedin.svg" height="44" alt="Lucas Lopes on LinkedIn" /></a>
 
-<img src="./assets/stack.svg" width="100%" alt="Stack: ia: Python, Gemini, Google ADK, Claude Code; apis: TypeScript, Node.js, Fastify, FastAPI, n8n; banco: Firestore, FAISS; infra: Google Cloud Run, Cloudflare; frontend: React, Vite, Tailwind, TanStack, shadcn/ui" />
+<img src="./assets/stack.svg" width="100%" alt="Stack: ai: Python, Gemini, Google ADK, Claude Code; apis: TypeScript, Node.js, Fastify, FastAPI, n8n; database: Firestore, FAISS; infra: Google Cloud Run, Cloudflare; frontend: React, Vite, Tailwind, TanStack, shadcn/ui" />
